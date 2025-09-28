@@ -1,0 +1,142 @@
+/* Agrega tus estilos personalizados aquí */
+:root {
+    --white: #ffffff;
+    --color-1: #CB8DF7;
+    --color-2: #F78DEE;
+    --color-3: #F78DB9;
+    --color-4: #B9F78D;
+    --color-5: #8DF7CB;
+    --black: #000000;
+    --instagram: #E1306C;
+    --youtube: #FF0000;
+    --github: #2dba4e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'Roboto', sans-serif;
+    font-size: 62.5%;
+}
+
+body {
+    background-image: url("https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWtrbGZ5dTd3eHhoOXc2cmYyNXZ2a3Q1ejNvc2IzNHh1aDRncmo2NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/7NS9RAepPQ0HJ85qJz/giphy.gif");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    max-height: 100%;
+}
+
+.container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.target {
+    width: 60rem;
+    height: 60rem;
+    background-color: var(--black);
+    border-radius: 70px;
+    overflow: hidden;
+
+    box-shadow: 15px 15px 20px rgba(0, 0, 0, .5);
+    /* opacity: 0.8; */
+}
+
+.header {
+    width: 100%;
+    height: 20rem;
+    overflow: hidden;
+    position: relative;
+    top: 0;
+}
+
+.header img {
+    width: 100%;
+    object-position: absolute;
+    top: -5rem;
+}
+
+.information {
+    width: 100%;
+    height: 29rem;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.information .logo{
+    width: 16rem;
+    height: 16rem;
+    border-radius: 100px;
+    border: 5px solid gray;
+    position: absolute;
+    top: -100px;
+    overflow: hidden;
+}
+
+.information .logo img {    
+    width: 100%;
+    margin-top: -10px;
+}
+.info h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-top: 70px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #aaaaaa;
+    
+}
+.info h3 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+    color: #707070;
+}
+
+.social-media {
+    width: 100%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.button {
+    width: 7.5rem;
+    height: 5rem;
+    margin: 0 15px;
+    border-radius: 10px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(36, 36, 36);
+}
+
+.social-media img {
+    height: 3.5rem;
+}
+
+.button.instagram:hover {
+    background-color: var(--instagram);
+}
+
+.button.youtube:hover {
+    background-color: var(--youtube);
+}
+
+.button.github:hover {
+    background-color: var(--github);
+}
